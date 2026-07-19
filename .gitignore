@@ -1,0 +1,10 @@
+# .gitignore
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+*.log
+*.lock
+package-lock.json
+yarn.lock
